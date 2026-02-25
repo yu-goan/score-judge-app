@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My First Page</title>
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+      <h1>はじめてのHTML</h1>
+
+      <p>今日の日付：2026/02/15</p>
+
+      <h2>今日の目標</h2>
+      <p>１時間は勉強する！</p>
+
+<ul>
+    <li>JavaScript復習</li>
+    <li>HTML</li>
+    <li>cssもやる！</li>
+</ul>
+
+  
+  <p id="message">今日もプログラミング頑張ってます！</p>
+
+  <button id="myBtn">がんばる！</button>
+<script>
+    const btn = document.getElementById("myBtn");
+    const msg = document.getElementById("message");
+
+    let count = 0;
+
+    btn.addEventListener("click", function(){
+        count++;
+
+        if(count === 1){
+            msg.textContent = "がんばった！✨";
+        }else if(count ===2){
+            msg.textContent = "えらい！👏";
+        }else{
+            msg.textContent = "天才すぎる😂🔥";
+        }
+  });
+
+</script>
+</body>
+</html>
